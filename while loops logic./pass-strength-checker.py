@@ -1,4 +1,4 @@
-```python
+
 import string
 
 
@@ -40,4 +40,3 @@ result = check_password(password)
 
 print(f"\nPassword Strength: {result}")
 print("=" * 35)
-```
